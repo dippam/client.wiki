@@ -1,0 +1,4 @@
+- Geotagging
+- OCR confidence
+- Text correction
+- Orcid authentication
