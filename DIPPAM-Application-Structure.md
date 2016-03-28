@@ -7,3 +7,23 @@
 1. Minimal administrative oversight needed.
 1. Cheap to host.
 
+# High-Level Components
+
+1. HTTP Server
+1. Search Service
+1. Dynamic Web Client 
+1. Static Web Client
+1. Mobile Web Client 
+1. iOS Mobile Client?
+1. Android Mobile Client?
+
+# Encouraging Feature Development 
+
+There is scope to add features to the application, e.g.:
+
+- Named Entity Extraction (placenames, identities)
+- Geo-tagging
+- Linguistic Analysis
+- Social Media Integration
+
+Adding features should be straightforward, either by using microservices or extending existing projects.
