@@ -16,6 +16,7 @@
 1. Mobile Web Client 
 1. iOS Mobile Client?
 1. Android Mobile Client?
+1. Usage Analytics
 
 # Encouraging Feature Development 
 
