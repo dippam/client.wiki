@@ -23,6 +23,16 @@ In the future, we might have:
 - Maps.
 - Videos.
 
+# High-Level Components
+
+1. HTTP Server
+1. Search Service
+1. Dynamic Web Client 
+1. Static Web Client
+1. Mobile Web Client 
+1. iOS Mobile Client?
+1. Android Mobile Client?
+1. Usage Analytics
 # Discussion
 
 For interactivity in the browser, we can use JavaScript or something that transpiles to it.
