@@ -2,12 +2,12 @@
 
 We'd like:
 
-- interactive functionality in the default web user interface.
-- a web interface that works without JavaScript and renders in all browsers.
-- a web application that's easy to host and serve.
-- an integrated toolchain that builds and tests all our assets (code, stylesheets, markup).
-- an automated method of deployment to production.
-- a simple query language, with a user interface that's easy to understand.
+1. interactive functionality in the default web user interface.
+1. a web interface that works without JavaScript and renders in all browsers.
+1. a web application that's easy to host and serve.
+1. an integrated toolchain that builds and tests all our assets (code, stylesheets, markup).
+1. an automated method of deployment to production.
+1. a simple query language, with a user interface that's easy to understand.
 
 We have: 
 
@@ -33,6 +33,7 @@ In the future, we might have:
 1. iOS Mobile Client?
 1. Android Mobile Client?
 1. Usage Analytics
+
 # Discussion
 
 For interactivity in the browser, we can use JavaScript or something that transpiles to it.
