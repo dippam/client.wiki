@@ -1,15 +1,19 @@
-# EPPI
+# By Collection
+
+## EPPI
 
 - Text
 - PDF
+- XML
 - DjVu?
 
-# IED
+## IED
 
 - JPG
+- PNG
 - Text
 
-# VMR
+## VMR
 
 - MP3
 - Text
