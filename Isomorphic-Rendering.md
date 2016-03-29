@@ -2,7 +2,7 @@
 
 We'd like:
 
-- JavaScript functionality in the default web user interface.
+- interactive functionality in the default web user interface.
 - a web interface that works without JavaScript and renders in all browsers.
 - a web application that's easy to host and serve.
 - an integrated toolchain that builds and tests all our assets (code, stylesheets, markup).
@@ -18,10 +18,18 @@ We have:
 
 In the future, we might have:
 
-- User Generated Content.
+- User Generated Content UGC.
 - Comments / Discussions.
 - Maps.
 - Videos.
+
+# Discussion
+
+For interactivity in the browser, we can use JavaScript or something that transpiles to it.
+
+Right now, it might be possible to get away without any or much server-side logic (besides a search service).  In the future, we'll need a way to manage UGC.
+
+The server component of the application should either be cross-platform or negligibly cheap to host.  The preferred host runs mostly Windows.  Some of the participating sites would like local mirrors if possible and only run Windows.
 
 # References
 
