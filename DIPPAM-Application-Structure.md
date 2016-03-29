@@ -18,7 +18,9 @@
 1. Android Mobile Client?
 1. Usage Analytics
 
-# Encouraging Feature Development 
+# Open Source
+
+## Encouraging Feature Development 
 
 There is scope to add features to the application, e.g.:
 
@@ -27,4 +29,4 @@ There is scope to add features to the application, e.g.:
 - Linguistic Analysis
 - Social Media Integration
 
-Adding features should be straightforward, either by using microservices or extending existing projects.
+Contributing features should be straightforward, either by using microservices or extending existing projects.  Pull requests are very welcome.
