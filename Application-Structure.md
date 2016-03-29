@@ -48,6 +48,8 @@ Currently Apache SOLR, proxied behind a thin Ruby API.
 
 Currently nginx.
 
+## Client Components
+
 ### Web Application
 
 Right now, it might be possible to get away without any or much server-side logic (besides a search service).  In the future, we'll need a way to manage UGC.
