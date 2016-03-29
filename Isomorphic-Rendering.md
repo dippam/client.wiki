@@ -27,6 +27,14 @@ In the future, we might have:
 
 For interactivity in the browser, we can use JavaScript or something that transpiles to it.
 
+## Server Components
+
+### Search Service
+
+This is currently provided by Apache SOLR.
+
+### Web Application
+
 Right now, it might be possible to get away without any or much server-side logic (besides a search service).  In the future, we'll need a way to manage UGC.
 
 The server component of the application should either be cross-platform or negligibly cheap to host.  The host runs prefers Microsoft Windows.  Some of the participating sites would like local mirrors if possible and only run Microsoft Windows.  The current solution is to use a virtualized container.
