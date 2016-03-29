@@ -39,6 +39,9 @@ In the future, we might have:
 ### Web Application
 
 Right now, it might be possible to get away without any or much server-side logic (besides a search service).  In the future, we'll need a way to manage UGC.  For interactivity in the browser, we can use JavaScript or something that transpiles to it.
+
+React would make server-side rendering easier because it's artificial DOM will emit HTML that can be sent to the client.  The predictability of component behavior and interaction is worth consideration too.
+
 ## Server Components
 
 ### Search Service
