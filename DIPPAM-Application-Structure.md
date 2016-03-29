@@ -30,3 +30,9 @@ There is scope to add features to the application, e.g.:
 - Social Media Integration
 
 Contributing features should be straightforward, either by using microservices or extending existing projects.  Pull requests are very welcome.
+
+## Permissions
+
+Some records relate to persons, living and dead, and users should be respectful of how they use information.  Conditions are listed in detail in the site's Ethical Use Policy.  Attribution for any of the record materials is also required and derivative works are not permitted without permission.
+
+On the other hand, the software written for the site is open source can be reused and transformed without permission or attribution, but feedback is very much appreciated.
