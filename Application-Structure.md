@@ -42,7 +42,11 @@ For interactivity in the browser, we can use JavaScript or something that transp
 
 ### Search Service
 
-This is currently provided by Apache SOLR, proxied behind a thin Ruby API.
+Currently Apache SOLR, proxied behind a thin Ruby API.
+
+### HTTP Server
+
+Currently nginx.
 
 ### Web Application
 
