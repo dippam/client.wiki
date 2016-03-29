@@ -34,10 +34,11 @@ In the future, we might have:
 1. Android Mobile Client?
 1. Usage Analytics
 
-# Discussion
+## Client Components
 
-For interactivity in the browser, we can use JavaScript or something that transpiles to it.
+### Web Application
 
+Right now, it might be possible to get away without any or much server-side logic (besides a search service).  In the future, we'll need a way to manage UGC.  For interactivity in the browser, we can use JavaScript or something that transpiles to it.
 ## Server Components
 
 ### Search Service
@@ -48,11 +49,7 @@ Currently Apache SOLR, proxied behind a thin Ruby API.
 
 Currently nginx.
 
-## Client Components
-
 ### Web Application
-
-Right now, it might be possible to get away without any or much server-side logic (besides a search service).  In the future, we'll need a way to manage UGC.
 
 The server component of the application should either be cross-platform or negligibly cheap to host.  The host runs prefers Microsoft Windows.  If feasible, participating sites would like local mirrors and they currently only run Microsoft Windows.  The current solution is a virtualized container.
 
