@@ -29,7 +29,7 @@ For interactivity in the browser, we can use JavaScript or something that transp
 
 Right now, it might be possible to get away without any or much server-side logic (besides a search service).  In the future, we'll need a way to manage UGC.
 
-The server component of the application should either be cross-platform or negligibly cheap to host.  The preferred host runs mostly Windows.  Some of the participating sites would like local mirrors if possible and only run Windows.
+The server component of the application should either be cross-platform or negligibly cheap to host.  The host runs prefers Microsoft Windows.  Some of the participating sites would like local mirrors if possible and only run Microsoft Windows.  The current solution is to use a virtualized container.
 
 # References
 
